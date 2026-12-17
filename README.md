@@ -11,7 +11,7 @@ A full-stack **Food Delivery Web Application** built with the **MERN Stack** (Mo
 - **User App (Frontend):** [food-del-frontend-kappa.vercel.app](https://food-del-frontend-kappa.vercel.app)
 - **Admin Panel:** [food-delivery-admin-nu-liart.vercel.app](https://food-delivery-admin-nu-liart.vercel.app/)
 - **Backend API:** [food-delivery-app-2-qkai.onrender.com](https://food-delivery-app-2-qkai.onrender.com)
-- **GitHub Repository:** [github.com/shivamyadav-techy/food-del](https://github.com/shivamyadav-techy/food-del)
+**GitHub Repository:** [github.com/shivamyadav-techy/food-delivery-app](https://github.com/shivamyadav-techy/food-delivery-app)
 
 ---
 
