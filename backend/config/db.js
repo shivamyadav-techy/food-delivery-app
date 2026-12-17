@@ -1,5 +1,17 @@
 import mongoose from "mongoose";
 
 export const connectDB = async () => {
-    await mongoose.connect('mongodb+srv://sy97936121_db_user:GqZpOV1muP0ebvWE@cluster0.pvqjcmr.mongodb.net/food-del').then(() => console.log("DB Connected"));
-}
+    try {
+        console.log(
+            "MONGODB_URI configured:",
+            Boolean(process.env.MONGODB_URI)
+        );
+
+        await mongoose.connect(process.env.MONGODB_URI);
+
+        console.log("DB Connected");
+    } catch (error) {
+        console.error("Database connection failed:", error);
+        process.exit(1);
+    }
+};
